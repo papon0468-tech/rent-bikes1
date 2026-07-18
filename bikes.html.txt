@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Available Bikes</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+.search-box{
+    max-width:500px;
+    margin:auto;
+}
+
+.price{
+    color:#198754;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.rating{
+    color:orange;
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.card{
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">
+🏍 Bike Rental
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="bikes.html">Bikes</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="dashboard.html">Dashboard</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="login.html">Logout</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">
+Available Bikes
+</h2>
+
+<div class="search-box mb-5">
+
+<input
+type="text"
+class="form-control"
+id="search"
+placeholder="Search Bike..."
+onkeyup="searchBike()">
+
+</div>
+
+<div class="row" id="bikeContainer">
+
+<!-- Bike 1 -->
+
+<div class="col-md-4 mb-4 bike">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=700&q=80">
+
+<div class="card-body">
+
+<h4>Royal Enfield Classic 350</h4>
+
+<p class="price">₹1200 / Day</p>
+
+<p class="rating">★★★★★</p>
+
+<a href="booking.html" class="btn btn-primary w-100">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Bike 2 -->
+
+<div class="col-md-4 mb-4 bike">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=700&q=80">
+
+<div class="card-body">
+
+<h4>KTM Duke 390</h4>
+
+<p class="price">₹1800 / Day</p>
+
+<p class="rating">★★★★★</p>
+
+<a href="booking.html" class="btn btn-primary w-100">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Bike 3 -->
+
+<div class="col-md-4 mb-4 bike">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=700&q=80">
+
+<div class="card-body">
+
+<h4>Yamaha R15</h4>
+
+<p class="price">₹900 / Day</p>
+
+<p class="rating">★★★★☆</p>
+
+<a href="booking.html" class="btn btn-primary w-100">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Bike 4 -->
+
+<div class="col-md-4 mb-4 bike">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=700&q=80">
+
+<div class="card-body">
+
+<h4>Bajaj Pulsar NS200</h4>
+
+<p class="price">₹1000 / Day</p>
+
+<p class="rating">★★★★☆</p>
+
+<a href="booking.html" class="btn btn-primary w-100">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Bike 5 -->
+
+<div class="col-md-4 mb-4 bike">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=80">
+
+<div class="card-body">
+
+<h4>TVS Apache RTR 200</h4>
+
+<p class="price">₹950 / Day</p>
+
+<p class="rating">★★★★☆</p>
+
+<a href="booking.html" class="btn btn-primary w-100">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Bike 6 -->
+
+<div class="col-md-4 mb-4 bike">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=700&q=80">
+
+<div class="card-body">
+
+<h4>Honda CB350</h4>
+
+<p class="price">₹1300 / Day</p>
+
+<p class="rating">★★★★★</p>
+
+<a href="booking.html" class="btn btn-primary w-100">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function searchBike(){
+
+let input=document.getElementById("search").value.toUpperCase();
+
+let bikes=document.getElementsByClassName("bike");
+
+for(let i=0;i<bikes.length;i++){
+
+let name=bikes[i].getElementsByTagName("h4")[0];
+
+if(name.innerHTML.toUpperCase().indexOf(input)>-1){
+
+bikes[i].style.display="block";
+
+}else{
+
+bikes[i].style.display="none";
+
+}
+
+}
+
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
